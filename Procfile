@@ -1,0 +1,1 @@
+web: python qqbot_webhook.py
